@@ -1,0 +1,56 @@
+#-------------------------
+# Environment & Local Config
+#-------------------------
+.env
+.env.*
+!.env.example
+/phpunit.xml
+/.php-cs-fixer.php
+.php-version
+.python-version
+
+#-------------------------
+# Temporary & Writable Files
+#-------------------------
+/writable/cache/*
+!/writable/cache/index.html
+/writable/logs/*
+!/writable/logs/index.html
+/writable/session/*
+!/writable/session/index.html
+/writable/uploads/*
+!/writable/uploads/index.html
+/writable/debugbar/*
+!/writable/debugbar/index.html
+/writable/**/*.db
+/writable/**/*.sqlite
+php_errors.log
+
+#-------------------------
+# Dependencies & Build Output
+#-------------------------
+/vendor/
+/node_modules/
+/build/
+/public/build/
+/tutorial/
+
+#-------------------------
+# IDEs & Editors
+#-------------------------
+.idea/
+*.iml
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+#-------------------------
+# OS Specific Files
+#-------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
